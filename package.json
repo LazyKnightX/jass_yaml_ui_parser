@@ -4,7 +4,7 @@
   "description": "一个用于读取YAML格式储存的Jass动作、函数的触发器UI配置数据的工具，可以自动读取function名字和返回值，并对应生成到action.txt、call.txt中。",
   "main": "jass_yaml_ui_parser.js",
   "dependencies": {
-    "js-yaml": "^3.13.1"
+    "js-yaml": "^4.1.1"
   },
   "devDependencies": {},
   "scripts": {
